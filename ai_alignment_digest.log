@@ -3288,3 +3288,8 @@
 2026-12-29 05:10:11,690 - __main__ - INFO - Generated digest
 2026-12-29 05:10:11,690 - __main__ - INFO - Saved digest to data/digests/digest_2026-12-29.txt
 2026-12-29 05:10:11,690 - __main__ - INFO - Saved digest
+2026-12-30 03:59:37,507 - __main__ - INFO - Summarizer initialized successfully
+2026-12-30 03:59:37,507 - __main__ - INFO - Loaded 0 posts
+2026-12-30 03:59:37,507 - __main__ - INFO - Generated digest
+2026-12-30 03:59:37,507 - __main__ - INFO - Saved digest to data/digests/digest_2026-12-30.txt
+2026-12-30 03:59:37,507 - __main__ - INFO - Saved digest
